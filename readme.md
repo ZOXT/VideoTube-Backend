@@ -2,6 +2,8 @@
 
 A complete RESTful backend for a video-sharing platform (YouTube-style), built with Node.js, Express, and MongoDB. It handles everything you'd expect from a real video platform's API layer: user authentication, video uploads, comments, likes, subscriptions, playlists, community posts (tweets), and channel dashboards.
 
+- [Model link](https://app.eraser.io/workspace/YtPqZ1VogxGy1jzIDkzj?origin=share)
+
 ## Features
 
 - **Authentication & Users**
